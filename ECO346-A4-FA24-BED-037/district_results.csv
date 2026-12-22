@@ -1,0 +1,134 @@
+dist_code,district,province,share,low,high,n_hh,n_valid,class_q,class_fj
+101.0,Abbottabad,Khyber Pakhtunkhwa,6.4,2.97,13.22,122.0,121.0,2.0,1.0
+102.0,Bajur,Khyber Pakhtunkhwa,8.6,4.41,16.12,107.0,107.0,2.0,2.0
+103.0,Bannu,Khyber Pakhtunkhwa,7.49,3.44,15.55,95.0,92.0,2.0,1.0
+104.0,Batagram,Khyber Pakhtunkhwa,17.59,9.96,29.18,72.0,70.0,4.0,3.0
+105.0,Bunair,Khyber Pakhtunkhwa,7.11,3.03,15.76,78.0,72.0,2.0,1.0
+106.0,Charsada,Khyber Pakhtunkhwa,11.04,6.85,17.31,157.0,152.0,3.0,2.0
+107.0,Chitral,Khyber Pakhtunkhwa,6.02,2.39,14.37,79.0,79.0,1.0,1.0
+108.0,D. I. Khan,Khyber Pakhtunkhwa,8.65,4.84,14.98,145.0,140.0,2.0,2.0
+109.0,Hangu,Khyber Pakhtunkhwa,2.24,0.34,13.23,87.0,85.0,1.0,1.0
+110.0,Haripur,Khyber Pakhtunkhwa,8.73,4.83,15.28,132.0,131.0,2.0,2.0
+111.0,Karak,Khyber Pakhtunkhwa,8.71,4.31,16.8,100.0,93.0,2.0,2.0
+112.0,Khyber,Khyber Pakhtunkhwa,0.66,0.06,6.68,122.0,122.0,1.0,1.0
+113.0,Kohat,Khyber Pakhtunkhwa,15.38,9.28,24.4,91.0,91.0,4.0,3.0
+114.0,Kohistan,Khyber Pakhtunkhwa,16.03,7.05,32.47,147.0,138.0,4.0,3.0
+115.0,Kurram,Khyber Pakhtunkhwa,3.23,0.88,11.12,65.0,65.0,1.0,1.0
+116.0,Lakki Marwat,Khyber Pakhtunkhwa,6.1,2.21,15.72,73.0,69.0,1.0,1.0
+117.0,Lower Dir,Khyber Pakhtunkhwa,20.36,14.6,27.66,170.0,168.0,4.0,3.0
+118.0,Malakand,Khyber Pakhtunkhwa,5.56,2.24,13.18,82.0,82.0,1.0,1.0
+119.0,Mansehra,Khyber Pakhtunkhwa,2.14,0.66,6.71,144.0,143.0,1.0,1.0
+120.0,Mardan,Khyber Pakhtunkhwa,10.44,6.6,16.12,176.0,172.0,3.0,2.0
+121.0,Mohmand,Khyber Pakhtunkhwa,17.16,9.17,29.83,61.0,58.0,4.0,3.0
+122.0,North Waziristan,Khyber Pakhtunkhwa,4.26,0.99,16.52,74.0,73.0,1.0,1.0
+123.0,Nowshera,Khyber Pakhtunkhwa,8.31,4.6,14.57,143.0,129.0,2.0,2.0
+124.0,Orakzai,Khyber Pakhtunkhwa,1.01,0.09,10.0,52.0,50.0,1.0,1.0
+125.0,Peshawar,Khyber Pakhtunkhwa,6.77,4.14,10.9,308.0,301.0,2.0,1.0
+126.0,Shangla,Khyber Pakhtunkhwa,1.64,0.26,9.46,58.0,58.0,1.0,1.0
+127.0,South Waziristan,Khyber Pakhtunkhwa,21.06,12.55,33.14,65.0,64.0,4.0,3.0
+128.0,Swabi,Khyber Pakhtunkhwa,3.91,1.76,8.46,158.0,153.0,1.0,1.0
+129.0,Swat,Khyber Pakhtunkhwa,11.79,6.69,19.95,132.0,131.0,3.0,2.0
+130.0,Tank,Khyber Pakhtunkhwa,28.79,17.84,42.95,55.0,54.0,5.0,4.0
+131.0,Tor Garh,Khyber Pakhtunkhwa,12.36,5.58,25.17,53.0,50.0,3.0,2.0
+132.0,Upper Dir,Khyber Pakhtunkhwa,11.72,7.23,18.45,155.0,154.0,3.0,2.0
+201.0,Attock,Punjab,2.73,1.17,6.24,209.0,207.0,1.0,1.0
+202.0,Bahawalnagar,Punjab,22.76,18.26,27.99,296.0,292.0,5.0,3.0
+203.0,Bahawalpur,Punjab,13.5,10.35,17.43,390.0,387.0,3.0,2.0
+204.0,Bhakhar,Punjab,11.6,7.62,17.26,192.0,186.0,3.0,2.0
+205.0,Chakwal,Punjab,8.65,5.16,14.13,177.0,173.0,2.0,2.0
+206.0,Chiniot,Punjab,12.37,7.88,18.89,158.0,158.0,3.0,2.0
+207.0,D. G. Khan,Punjab,20.61,15.31,27.14,190.0,188.0,4.0,3.0
+208.0,Faisalabad,Punjab,7.21,5.3,9.74,597.0,589.0,2.0,1.0
+209.0,Gujranwala,Punjab,9.72,6.86,13.6,368.0,351.0,2.0,2.0
+210.0,Gujrat,Punjab,2.01,0.8,4.94,255.0,243.0,1.0,1.0
+211.0,Hafizabad,Punjab,6.37,3.33,11.83,153.0,150.0,1.0,1.0
+212.0,Islamabad,Islamabad,6.55,3.5,11.94,165.0,162.0,2.0,1.0
+213.0,Jehlum,Punjab,10.34,6.18,16.82,158.0,155.0,3.0,2.0
+214.0,Jhang,Punjab,21.62,16.57,27.69,261.0,254.0,5.0,3.0
+215.0,Kasur,Punjab,27.63,22.74,33.12,322.0,312.0,5.0,4.0
+216.0,Khanewal,Punjab,22.21,17.46,27.83,267.0,263.0,5.0,3.0
+217.0,Khushab,Punjab,7.89,4.53,13.41,161.0,156.0,2.0,2.0
+218.0,Lahore,Punjab,13.8,10.99,17.2,706.0,638.0,3.0,2.0
+219.0,Layyah,Punjab,41.04,30.78,52.13,80.0,80.0,5.0,5.0
+220.0,Lodhran,Punjab,21.73,15.69,29.28,161.0,151.0,5.0,3.0
+221.0,Mandi Bahauddin,Punjab,9.33,5.35,15.75,142.0,138.0,2.0,2.0
+222.0,Mianwali,Punjab,7.4,4.14,12.9,174.0,168.0,2.0,1.0
+223.0,Multan,Punjab,10.39,7.68,13.93,418.0,413.0,3.0,2.0
+224.0,Muzaffar Garh,Punjab,20.85,16.68,25.74,384.0,377.0,4.0,3.0
+225.0,Nankana Sahib,Punjab,14.48,9.21,22.02,141.0,129.0,4.0,2.0
+226.0,Narowal,Punjab,13.66,9.33,19.56,188.0,186.0,3.0,2.0
+227.0,Okara,Punjab,2.25,0.84,5.92,184.0,181.0,1.0,1.0
+228.0,Pakpattan,Punjab,2.18,0.86,5.4,202.0,193.0,1.0,1.0
+229.0,Rahim Yar Khan,Punjab,14.12,10.49,18.75,299.0,295.0,3.0,2.0
+230.0,Rajanpur,Punjab,14.33,9.65,20.75,160.0,159.0,3.0,2.0
+231.0,Rawalpindi,Punjab,8.23,6.0,11.2,530.0,522.0,2.0,2.0
+232.0,Sahiwal,Punjab,2.94,1.41,6.05,249.0,239.0,1.0,1.0
+233.0,Sargodha,Punjab,12.77,9.52,16.93,336.0,332.0,3.0,2.0
+234.0,Sheikhupura,Punjab,11.38,8.11,15.73,316.0,309.0,3.0,2.0
+235.0,Sialkot,Punjab,9.67,6.22,14.75,216.0,215.0,2.0,2.0
+236.0,T.T. Singh,Punjab,13.75,9.48,19.52,198.0,195.0,3.0,2.0
+237.0,Vehari,Punjab,8.1,4.95,12.97,194.0,192.0,2.0,2.0
+301.0,Badin,Sindh,21.39,15.11,29.38,160.0,152.0,5.0,3.0
+302.0,Dadu,Sindh,25.33,17.43,35.29,104.0,104.0,5.0,4.0
+303.0,Ghotki,Sindh,12.57,8.39,18.4,178.0,176.0,3.0,2.0
+304.0,Hyderabad,Sindh,14.31,9.9,20.25,232.0,213.0,3.0,2.0
+305.0,Jacobabad,Sindh,9.3,5.03,16.54,122.0,112.0,2.0,2.0
+306.0,Jamshoro,Sindh,28.05,18.12,40.72,85.0,82.0,5.0,4.0
+307.0,Karachi Central,Sindh,9.53,6.5,13.79,321.0,303.0,2.0,2.0
+308.0,Karachi East,Sindh,6.87,4.3,10.8,281.0,261.0,2.0,1.0
+309.0,Karachi Malir,Sindh,6.02,2.78,12.57,153.0,141.0,1.0,1.0
+310.0,Karachi South,Sindh,5.32,2.9,9.56,211.0,202.0,1.0,1.0
+311.0,Karachi West,Sindh,8.85,5.82,13.25,261.0,240.0,2.0,2.0
+312.0,Kashmore,Sindh,31.97,22.52,43.19,91.0,91.0,5.0,4.0
+313.0,Khairpur,Sindh,29.86,24.24,36.15,232.0,231.0,5.0,4.0
+314.0,Korangi,Sindh,5.79,2.88,11.32,164.0,156.0,1.0,1.0
+315.0,Larkana,Sindh,17.66,12.44,24.45,166.0,165.0,4.0,3.0
+316.0,Matiari,Sindh,20.36,12.48,31.42,80.0,75.0,4.0,3.0
+317.0,Mir Pur Khas,Sindh,4.73,2.12,10.24,162.0,128.0,1.0,1.0
+318.0,Nowshero Feroze,Sindh,8.25,4.44,14.83,136.0,135.0,2.0,2.0
+319.0,Sanghar,Sindh,12.3,7.84,18.79,165.0,159.0,3.0,2.0
+320.0,Shahdadkot,Sindh,27.59,20.22,36.42,127.0,123.0,5.0,4.0
+321.0,Shaheed Banazir Abad,Sindh,16.86,11.71,23.66,165.0,162.0,4.0,3.0
+322.0,Shikarpur,Sindh,21.32,14.5,30.21,118.0,116.0,5.0,3.0
+323.0,Sujawal,Sindh,16.01,9.64,25.4,94.0,94.0,4.0,3.0
+324.0,Sukkur,Sindh,14.8,9.63,22.05,134.0,132.0,4.0,2.0
+325.0,Tando Allah Yar,Sindh,18.88,11.64,29.16,88.0,86.0,4.0,3.0
+326.0,Tando Muhammad Khan,Sindh,18.05,11.54,27.12,103.0,101.0,4.0,3.0
+327.0,Tharparkar,Sindh,11.28,6.67,18.46,131.0,122.0,3.0,2.0
+328.0,Thatta,Sindh,18.39,12.02,27.09,120.0,107.0,4.0,3.0
+329.0,Umer Kot,Sindh,15.9,9.14,26.22,94.0,86.0,4.0,3.0
+401.0,Awaran,Balochistan,58.78,39.26,75.89,46.0,45.0,5.0,5.0
+402.0,Barkhan,Balochistan,49.86,35.6,64.13,64.0,64.0,5.0,5.0
+404.0,Dera Bugti,Balochistan,31.86,20.82,45.39,69.0,69.0,5.0,4.0
+405.0,Duki,Balochistan,18.95,9.45,34.4,37.0,37.0,4.0,3.0
+406.0,Gwadar,Balochistan,2.15,0.27,15.11,49.0,47.0,1.0,1.0
+407.0,Harnai,Balochistan,10.03,4.08,22.6,55.0,53.0,3.0,2.0
+408.0,Jaffarabad,Balochistan,41.1,29.83,53.4,79.0,79.0,5.0,5.0
+410.0,Kachhi/ Bolan,Balochistan,23.87,13.25,39.15,64.0,64.0,5.0,4.0
+411.0,Kalat,Balochistan,23.03,14.9,33.82,80.0,78.0,5.0,3.0
+412.0,Kech/Turbat,Balochistan,10.87,4.86,22.55,89.0,87.0,3.0,2.0
+413.0,Kharan,Balochistan,15.33,8.28,26.65,71.0,61.0,4.0,3.0
+414.0,Khuzdar,Balochistan,27.09,18.64,37.6,96.0,95.0,5.0,4.0
+415.0,Kohlu,Balochistan,2.34,0.39,12.76,44.0,41.0,1.0,1.0
+416.0,Lasbela,Balochistan,5.47,1.49,18.09,43.0,43.0,1.0,1.0
+417.0,Loralai,Balochistan,20.99,10.91,36.54,67.0,66.0,4.0,3.0
+418.0,Mastung,Balochistan,18.95,10.47,31.86,62.0,62.0,4.0,3.0
+420.0,Nasirabad/ Tamboo,Balochistan,37.66,22.9,55.15,79.0,73.0,5.0,5.0
+421.0,Nushki,Balochistan,17.08,8.8,30.53,52.0,51.0,4.0,3.0
+423.0,Pishin,Balochistan,20.97,13.57,30.96,130.0,128.0,4.0,3.0
+424.0,Qilla Abdullah,Balochistan,26.73,17.12,39.19,71.0,69.0,5.0,4.0
+425.0,Qilla Saifullah,Balochistan,3.17,0.75,12.44,62.0,62.0,1.0,1.0
+426.0,Quetta,Balochistan,21.27,15.31,28.76,189.0,183.0,5.0,3.0
+427.0,Shaheed Sikandar Abad,Balochistan,13.49,5.78,28.38,37.0,37.0,3.0,2.0
+428.0,Sherani,Balochistan,1.87,0.12,23.51,26.0,26.0,1.0,1.0
+429.0,Sibbi,Balochistan,16.42,7.22,33.17,76.0,76.0,4.0,3.0
+430.0,Sohbatpur,Balochistan,26.82,16.03,41.31,50.0,50.0,5.0,4.0
+431.0,Washuk,Balochistan,13.17,6.66,24.35,67.0,66.0,3.0,2.0
+433.0,Ziarat,Balochistan,8.65,3.23,21.17,69.0,67.0,2.0,2.0
+,Panjgur,Balochistan,,,,,,,
+,Jhal Magsi,Balochistan,,,,,,,
+,Chagai,Balochistan,,,,,,,
+,Zhob,Balochistan,,,,,,,
+,Musakhel,Balochistan,,,,,,,
+,Azad Jammu and Kashmir,Azad Jammu and Kashmir,,,,,,,
+,Gilgit-Baltistan,Gilgit-Baltistan,,,,,,,
